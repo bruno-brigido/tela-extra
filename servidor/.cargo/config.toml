@@ -1,0 +1,6 @@
+[env]
+CXXSTDLIB_x86_64_pc_windows_gnu = "static=stdc++"
+
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-g++"
+rustflags = ["-C", "target-feature=+crt-static", "-L", "native=/usr/lib/gcc/x86_64-w64-mingw32/13-win32", "-C", "link-args=-static -static-libgcc -static-libstdc++"]

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#14181D</color>
+    <color name="ambar">#FFB224</color>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/ambar</item>
+        <item name="android:colorPrimary">@color/fundo</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+    </style>
+    <style name="Tela" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:colorAccent">@color/ambar</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

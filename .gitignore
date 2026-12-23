@@ -1,0 +1,9 @@
+chave/
+servidor/target/
+publicar/
+android/obra/
+*.idsig
+*.jks
+*.pem
+instalador/TelaExtra-Instalador.exe
+android/TelaExtra.apk
